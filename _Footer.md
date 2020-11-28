@@ -1,1 +1,0 @@
-Guide from Beginner to Intermediate
